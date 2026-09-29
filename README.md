@@ -100,3 +100,7 @@ uv run ruff check custom_components tests tools  # lint
 
 Tests use `pytest-homeassistant-custom-component`; no hardware or network
 access is needed.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
